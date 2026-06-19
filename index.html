@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resky Ayu Dewi Talasari | Research Portfolio</title>
+  <meta name="description" content="Portofolio riset akademik Ir. Resky Ayu Dewi Talasari, S.Kom., M.Kom. — Machine Learning, Deep Learning, dan Network Security Researcher." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">Resky Ayu Dewi Talasari</div>
+      <ul class="nav-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#research">Riset</a></li>
+        <li><a href="#publications">Publikasi</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#books">Buku</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-label">Portofolio Riset &amp; Akademik</p>
+      <p class="hero-subtitle">Machine Learning &nbsp;·&nbsp; Deep Learning &nbsp;·&nbsp; Network Security</p>
+      <div class="hero-chips">
+        <span class="chip">AI for Health</span>
+        <span class="chip">Cybersecurity</span>
+        <span class="chip">Explainable AI</span>
+        <span class="chip">IoT Security</span>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-n" data-target="10">0</span><span class="hstat-l">Proyek Riset</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n" data-target="5">0</span><span class="hstat-l">Jurnal / Konferensi</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n" data-target="2">0</span><span class="hstat-l">Kontribusi Buku</span></div>
+      </div>
+      <a href="#research" class="hero-cta">Lihat Portofolio</a>
+    </div>
+    <div class="hero-line"></div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-tag">Tentang</div>
+      <h2 class="section-title">Profil Singkat</h2>
+      <div class="about-grid">
+        <div class="about-bio">
+          <p>Memiliki minat pada bidang <strong>machine learning</strong>, <strong>deep learning</strong>, <strong>keamanan siber</strong>, dan <strong>Explainable AI</strong>, khususnya dalam penerapannya pada AI medis dan keamanan jaringan.</p>
+          <p>Berfokus pada pengembangan model prediksi dan klasifikasi yang tidak hanya akurat, tetapi juga mampu memberikan penjelasan hasil yang mudah dipahami dan dapat digunakan sebagai dasar pengambilan keputusan.</p>
+        </div>
+        <div class="about-skills">
+          <div class="skill-row">
+            <div class="skill-item">
+              <div class="skill-name">Machine Learning</div>
+              <div class="skill-detail">Random Forest, XGBoost, Support Vector Machine (SVM), Naive Bayes (NB), Gradient Boosting &amp; Light Gradient Boosting Machine (LGBM)</div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">Deep Learning</div>
+              <div class="skill-detail">Convolutional Neural Network (CNN) &amp; Autoencoders</div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">Explainable AI</div>
+              <div class="skill-detail">SHapley Additive exPlanations (SHAP), Gradient Weighted Class Activation Mapping (Grad-CAM) &amp; Local Interpretable Model-agnostic Explanations (LIME)</div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">Cybersecurity</div>
+              <div class="skill-detail">Intrusion Detection System (IDS), phishing detection, IoT malware detection, digital forensics</div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">Evaluasi Model</div>
+              <div class="skill-detail">Accuracy, Precision, Recall, F1-score, confusion matrix</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Academic Projects -->
+  <section class="section bg-light" id="research">
+    <div class="container">
+      <div class="section-tag">Portofolio</div>
+      <h2 class="section-title">Research &amp; Academic Projects</h2>
+
+      <!-- ── Research 1 ────────────────────────────────── -->
+      <article class="rcard" id="r1">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">International Conference on Smart Computing and Communication — 2024</span>
+            <span class="rcard-tag tag-conf">Conference</span>
+          </div>
+          <h3 class="rcard-title">Zero-Shot Entity Recognition on Forensic Timeline</h3>
+          <a href="https://ieeexplore.ieee.org/abstract/document/10690409" target="_blank" rel="noopener noreferrer" class="rcard-link">Lihat Publikasi &rarr;</a>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini membahas pengenalan entitas pada forensic timeline dalam investigasi digital forensik menggunakan metode <em>zero-shot</em> berbasis Large Language Model (LLM). Model yang diuji meliputi Claude Anthropic dan ChatGPT OpenAI. Hasil penelitian menunjukkan bahwa model Anthropic memiliki konsistensi pengenalan entitas lebih tinggi dibandingkan OpenAI, meski kedua model menghasilkan performa yang bervariasi bergantung pada kompleksitas entitas forensik yang dikenali. Penelitian ini berkontribusi pada pengembangan metode analisis forensik digital yang lebih efisien dan adaptif tanpa memerlukan data pelatihan berlabel.</p>
+          <div class="rcard-images">
+            <figure class="rimg-fig">
+              <img src="images/image1.png" alt="Dokumentasi publikasi Zero-Shot NER" loading="lazy" />
+              <figcaption>Dokumentasi publikasi penelitian</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image2.png" alt="Diagram alur penelitian Zero-Shot NER" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image3.png" alt="Hasil eksperimen Zero-Shot NER" loading="lazy" />
+              <figcaption>Output hasil eksperimen</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 2 ────────────────────────────────── -->
+      <article class="rcard" id="r2">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">International Conference on Computing Communication and Networking Technologies (ICCCNT) — 2024</span>
+            <span class="rcard-tag tag-conf">Conference</span>
+          </div>
+          <h3 class="rcard-title">Exploring the Potential of Feature Selection Methods for Effective and Efficient IoT Malware Detection</h3>
+          <a href="https://ieeexplore.ieee.org/abstract/document/10726080" target="_blank" rel="noopener noreferrer" class="rcard-link">Lihat Publikasi &rarr;</a>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini membahas deteksi malware pada lingkungan Internet of Things (IoT) dengan menekankan peran feature selection dalam meningkatkan efektivitas dan efisiensi model klasifikasi. Berbagai metode feature selection dievaluasi untuk mengidentifikasi fitur paling relevan dari data trafik jaringan IoT, sehingga dapat mengurangi kompleksitas model tanpa mengorbankan akurasi deteksi.</p>
+          <div class="rcard-images">
+            <figure class="rimg-fig">
+              <img src="images/image4.png" alt="Dokumentasi publikasi IoT Malware" loading="lazy" />
+              <figcaption>Dokumentasi publikasi</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image5.png" alt="Hasil eksperimen IoT Malware" loading="lazy" />
+              <figcaption>Hasil eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image6.png" alt="Diagram alur IoT Malware" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 3 ────────────────────────────────── -->
+      <article class="rcard" id="r3">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Pinisi Discretion Review — 2024</span>
+            <span class="rcard-tag tag-journal">Journal</span>
+          </div>
+          <h3 class="rcard-title">Improving the UI/UX Quality of the JasBi Application using UEQ and UCD</h3>
+          <a href="https://ojs.unm.ac.id/UDR/article/view/54053" target="_blank" rel="noopener noreferrer" class="rcard-link">Lihat Publikasi &rarr;</a>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini membahas evaluasi dan perancangan ulang User Interface (UI) serta User Experience (UX) pada aplikasi JasBi menggunakan dua pendekatan utama: User Experience Questionnaire (UEQ) untuk mengukur kualitas pengalaman pengguna secara kuantitatif, dan User-Centered Design (UCD) untuk memastikan desain yang dihasilkan sesuai kebutuhan dan ekspektasi pengguna. Berdasarkan kebutuhan pengguna, penelitian ini menghasilkan rancangan ulang antarmuka dalam bentuk low-fidelity dan high-fidelity prototype.</p>
+          <div class="rcard-images rcard-images-2">
+            <figure class="rimg-fig">
+              <img src="images/image7.png" alt="Dokumentasi publikasi UX JasBi" loading="lazy" />
+              <figcaption>Dokumentasi publikasi</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image8.jpeg" alt="Hasil eksperimen UX JasBi" loading="lazy" />
+              <figcaption>Hasil penelitian / prototype</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 4 ────────────────────────────────── -->
+      <article class="rcard" id="r4">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">International Conference on Information and Communication Technology — 2024</span>
+            <span class="rcard-tag tag-conf">Conference</span>
+          </div>
+          <h3 class="rcard-title">Normality Shift Identification for Anomaly Detection of Windows Event Logs</h3>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini membahas identifikasi normality shift pada Windows Event Logs untuk meningkatkan kinerja model deteksi anomali. Normality shift terjadi ketika distribusi data normal berubah seiring waktu, menyebabkan penurunan performa model yang sebelumnya telah dilatih. Hasil penelitian menunjukkan bahwa normality shift berdampak negatif terhadap performa model deteksi anomali. Setelah dilakukan retraining dengan data yang mencerminkan normality shift, performa model meningkat secara signifikan.</p>
+          <div class="rcard-images">
+            <figure class="rimg-fig">
+              <img src="images/image9.png" alt="Dokumentasi publikasi Normality Shift" loading="lazy" />
+              <figcaption>Dokumentasi publikasi</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image10.png" alt="Hasil eksperimen Normality Shift" loading="lazy" />
+              <figcaption>Hasil eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image11.png" alt="Diagram alur Normality Shift" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 5 ────────────────────────────────── -->
+      <article class="rcard" id="r5">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Academic Research</span>
+            <span class="rcard-tag tag-research">Research</span>
+          </div>
+          <h3 class="rcard-title">Machine Learning-Based Software Defect Prediction</h3>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini membahas evaluasi performa model machine learning dalam memprediksi cacat perangkat lunak atau software defect prediction. Berbagai algoritma ML diuji dan dibandingkan menggunakan metrik standar evaluasi model. Hasil penelitian menunjukkan bahwa SVM memiliki performa yang paling kuat dan konsisten dalam memprediksi cacat perangkat lunak di berbagai kondisi dataset.</p>
+          <div class="rcard-images rcard-images-2">
+            <figure class="rimg-fig">
+              <img src="images/image12.png" alt="Diagram alur Software Defect Prediction" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image13.jpg" alt="Hasil Software Defect Prediction" loading="lazy" />
+              <figcaption>Output hasil eksperimen</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 6 ────────────────────────────────── -->
+      <article class="rcard" id="r6">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Journal of Embedded System Security and Intelligent Systems — 2025</span>
+            <span class="rcard-tag tag-journal">Journal</span>
+          </div>
+          <h3 class="rcard-title">Analyzing the Impact of Data Filtering on Anomaly Detection under Distribution Shift Conditions</h3>
+          <a href="https://journal.unm.ac.id/index.php/JESSI/article/view/10051" target="_blank" rel="noopener noreferrer" class="rcard-link">Lihat Publikasi &rarr;</a>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini membahas pengaruh data filtering terhadap kinerja deteksi anomali pada Windows Event Logs dan Sysmon ketika terjadi distribution shift. Dua kondisi utama diuji: sebelum dan sesudah filtering diterapkan dalam berbagai skenario distribusi data. Hasil penelitian menunjukkan bahwa data filtering tidak selalu meningkatkan kinerja deteksi anomali. Filtering dapat memperburuk performa model ketika kondisi distribusi berubah secara signifikan, namun tetap bermanfaat dalam skenario distribusi yang stabil.</p>
+          <div class="rcard-images">
+            <figure class="rimg-fig">
+              <img src="images/image14.png" alt="Dokumentasi publikasi Data Filtering" loading="lazy" />
+              <figcaption>Dokumentasi publikasi</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image15.png" alt="Hasil eksperimen Data Filtering" loading="lazy" />
+              <figcaption>Hasil eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image16.png" alt="Diagram alur Data Filtering" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 7 ────────────────────────────────── -->
+      <article class="rcard" id="r7">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Journal of Embedded System Security and Intelligent Systems — 2025</span>
+            <span class="rcard-tag tag-journal">Journal</span>
+          </div>
+          <h3 class="rcard-title">AI-Powered Botox Dosage Classification: A Comparative Study of CNN Architectures on Facial Wrinkle Analysis</h3>
+          <a href="https://journal.unm.ac.id/index.php/JESSI/article/view/10050" target="_blank" rel="noopener noreferrer" class="rcard-link">Lihat Publikasi &rarr;</a>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini membahas otomatisasi klasifikasi dosis Botulinum Toxin (BOTOX) berdasarkan analisis kerutan dahi menggunakan arsitektur CNN yang beragam. Berbagai model deep learning diuji untuk mengklasifikasikan tingkat keparahan kerutan dahi sebagai dasar rekomendasi dosis BOTOX yang tepat dan terukur secara klinis.</p>
+          <div class="rcard-images">
+            <figure class="rimg-fig">
+              <img src="images/image17.png" alt="Dokumentasi publikasi Botox CNN" loading="lazy" />
+              <figcaption>Dokumentasi publikasi</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image18.png" alt="Diagram alur Botox CNN" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image19.png" alt="Hasil Botox CNN" loading="lazy" />
+              <figcaption>Output hasil eksperimen</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 8 ────────────────────────────────── -->
+      <article class="rcard" id="r8">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Academic Research — 2026</span>
+            <span class="rcard-tag tag-research">Research</span>
+          </div>
+          <h3 class="rcard-title">Analisis Fitur Penting dan Explainable AI untuk Deteksi Penyakit Jantung Berbasis Machine Learning</h3>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini membahas deteksi dini penyakit jantung menggunakan machine learning dengan menekankan dua aspek utama, yaitu pemilihan fitur penting dan interpretabilitas model melalui Explainable AI. Metode penelitian membandingkan tiga algoritma, yaitu Random Forest, XGBoost, dan Support Vector Machine, yang dikombinasikan dengan analisis SHAP dan LIME untuk menjelaskan kontribusi setiap fitur dalam prediksi. Sistem diimplementasikan dalam web app berbasis Streamlit yang memungkinkan prediksi penyakit jantung secara interaktif.</p>
+          <div class="rcard-images">
+            <figure class="rimg-fig">
+              <img src="images/image21.png" alt="Diagram alur Heart Disease" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image22.png" alt="Output Heart Disease" loading="lazy" />
+              <figcaption>Output hasil eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image23.png" alt="UI website prediksi penyakit jantung" loading="lazy" />
+              <figcaption>UI website prediksi penyakit jantung</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 9 ────────────────────────────────── -->
+      <article class="rcard" id="r9">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Academic Research — 2026</span>
+            <span class="rcard-tag tag-research">Research</span>
+          </div>
+          <h3 class="rcard-title">Phishing URL Detection Using URL Characteristics: A Multi-Algorithm Machine Learning and Explainable AI (XAI) Approach</h3>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini berfokus pada pengembangan sistem deteksi URL berbahaya berbasis machine learning untuk mendeteksi phishing, malware, dan malicious URL secara otomatis berdasarkan karakteristik URL. Penelitian menggunakan pendekatan supervised classification dengan membandingkan enam algoritma machine learning — Random Forest, XGBoost, Decision Tree, SVM, Logistic Regression, dan Naïve Bayes. Dataset terdiri dari 24.390 URL mencakup kategori benign, phishing, defacement, dan malware, dengan feature engineering menggunakan 13 fitur URL. Random Forest dan XGBoost memperoleh performa terbaik dengan Accuracy, Precision, Recall, dan F1-score <strong>97,5%</strong>. XAI mengidentifikasi domain length, HTTPS, dan suspicious words sebagai indikator utama. Sistem diimplementasikan dalam web app Streamlit untuk deteksi real-time.</p>
+          <div class="rcard-images">
+            <figure class="rimg-fig">
+              <img src="images/image24.png" alt="Diagram alur Phishing URL" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image25.png" alt="Output hasil penelitian Phishing URL" loading="lazy" />
+              <figcaption>Output hasil penelitian</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image26.png" alt="UI website Phishing URL" loading="lazy" />
+              <figcaption>UI website prediksi URL phishing</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ── Research 10 ────────────────────────────────── -->
+      <article class="rcard" id="r10">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Academic Research — 2026</span>
+            <span class="rcard-tag tag-research">Research</span>
+          </div>
+          <h3 class="rcard-title">Multi-Class Skin Disease Classification Using Transfer Learning and Explainable AI</h3>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Penelitian ini mengembangkan sistem klasifikasi multi-kelas penyakit kulit dengan memanfaatkan transfer learning dan Explainable AI untuk meningkatkan akurasi sekaligus transparansi keputusan model. Dataset mencakup 10 kelas penyakit kulit termasuk melanoma, basal cell carcinoma, eczema, melanocytic nevi, psoriasis, dan benign keratosis-like lesion. Tiga arsitektur pretrained CNN diuji: EfficientNetB0, ResNet50, dan DenseNet201. Dataset diseimbangkan melalui directed undersampling (1.200 gambar per kelas). DenseNet201 tampil sebagai model terbaik dengan accuracy <strong>87,79%</strong>, precision 87,51%, recall 87,48%, dan F1-score 87,45%. Analisis interpretabilitas menggunakan Grad-CAM, SHAP, dan LIME memvisualisasikan area citra paling berpengaruh untuk verifikasi klinis.</p>
+          <div class="rcard-images rcard-images-2">
+            <figure class="rimg-fig">
+              <img src="images/image27.png" alt="Diagram alur Skin Disease" loading="lazy" />
+              <figcaption>Diagram alur penelitian / eksperimen</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image28.png" alt="Output Skin Disease" loading="lazy" />
+              <figcaption>Output hasil penelitian</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="section" id="publications">
+    <div class="container">
+      <div class="section-tag">Publikasi</div>
+      <h2 class="section-title">Jurnal Ilmiah</h2>
+
+      <div class="pub-card" id="pub1">
+        <div class="pub-left">
+          <span class="pub-type">Survey Paper</span>
+          <span class="pub-year">2025</span>
+        </div>
+        <div class="pub-right">
+          <div class="pub-venue">JUTI: Jurnal Ilmiah Teknologi Informasi</div>
+          <h3 class="pub-title">Survey on Cybersecurity Risks in Edge Computing for the Internet of Things: Understanding Cyber Attacks, Threats, and Mitigation</h3>
+          <p class="pub-abstract">Paper survei yang memetakan risiko keamanan siber pada edge computing dalam ekosistem IoT, mencakup UDP flood, ICMP flood, worm, botnet, SYN DDoS, DNS DDoS, Trojan, brute force, APT, ransomware, sniffing, dan Man-in-the-Middle. Mengklasifikasikan risiko ke empat kategori utama serta memberikan rekomendasi strategi mitigasi komprehensif.</p>
+          <div class="pub-images">
+            <figure class="rimg-fig">
+              <img src="images/image29.png" alt="Dokumentasi publikasi JUTI" loading="lazy" />
+              <figcaption>Dokumentasi publikasi</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image30.png" alt="Taksonomi survei" loading="lazy" />
+              <figcaption>Taksonomi survei</figcaption>
+            </figure>
+          </div>
+          <div class="pub-keywords">
+            <span>Edge Computing</span><span>IoT Security</span><span>DDoS</span><span>Mitigation</span><span>Cyber Threats</span>
+          </div>
+          <a href="https://juti.if.its.ac.id/index.php/juti/article/view/1210" target="_blank" rel="noopener noreferrer" class="pub-link">Lihat Publikasi &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section bg-light" id="projects">
+    <div class="container">
+      <div class="section-tag">Proyek</div>
+      <h2 class="section-title">Proyek Teknis</h2>
+
+      <article class="rcard" id="proj1">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Network Security Project</span>
+            <span class="rcard-tag tag-proj">Project</span>
+          </div>
+          <h3 class="rcard-title">Deteksi Serangan DDoS dengan Intrusion Detection System Suricata</h3>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Deteksi serangan Distributed Denial of Service (DDoS) menggunakan IDS Suricata. Jenis serangan yang diuji meliputi SYN Flood, UDP Flood, HTTP Flood, dan Ping Flood. Simulasi serangan dilakukan menggunakan Hping3 dan LOIC, kemudian Suricata dikonfigurasi dengan custom rule untuk mengenali pola serangan. System Monitor Ubuntu digunakan untuk memantau dampak serangan terhadap CPU, RAM, dan trafik jaringan; log Suricata menampilkan aktivitas serangan yang terdeteksi, jenis serangan, sumber trafik, klasifikasi ancaman, dan prioritas deteksi.</p>
+          <div class="rcard-images">
+            <figure class="rimg-fig">
+              <img src="images/image31.png" alt="Hasil rekapitulasi serangan DDoS" loading="lazy" />
+              <figcaption>Hasil rekapitulasi serangan</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image32.png" alt="System monitor DDoS" loading="lazy" />
+              <figcaption>UI sistem monitor pengaruh serangan</figcaption>
+            </figure>
+            <figure class="rimg-fig">
+              <img src="images/image33.png" alt="Log Suricata" loading="lazy" />
+              <figcaption>Log Suricata — aktivitas serangan</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="rcard" id="proj2">
+        <div class="rcard-header">
+          <div class="rcard-meta">
+            <span class="rcard-venue">Balai Diklat Industri Denpasar — 2021</span>
+            <span class="rcard-tag tag-proj">Project</span>
+          </div>
+          <h3 class="rcard-title">3D Animation Layout Creation</h3>
+        </div>
+        <div class="rcard-body">
+          <p class="rcard-desc">Pembuatan layout animasi 3D berdasarkan storyboard yang telah disusun. Proses pengerjaan mencakup penerjemahan storyboard ke dalam visual kartun, pengaturan komposisi adegan, serta penerapan variasi shot size seperti close up, medium shot, dan eye level. Proyek juga mencakup pembuatan logo tim sebagai identitas visual produksi. Dikerjakan menggunakan Autodesk 3ds Max.</p>
+          <div class="rcard-images rcard-images-1">
+            <figure class="rimg-fig">
+              <img src="images/image34.jpeg" alt="3D Animation Layout" loading="lazy" />
+              <figcaption>Output layout animasi 3D</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Books -->
+  <section class="section" id="books">
+    <div class="container">
+      <div class="section-tag">Penulisan</div>
+      <h2 class="section-title">Kontribusi Buku</h2>
+      <div class="books-grid">
+        <div class="book-card" id="book1">
+          <div class="book-num">01</div>
+          <img src="sampul/buku1.JPG" alt="Sampul Teknologi Wireless" class="book-cover" loading="lazy" />
+          <h3 class="book-title">Teknologi Wireless: Konsep, Arsitektur, dan Inovasi di Era Konektivitas Modern</h3>
+          <p class="book-desc">Buku yang membahas perkembangan teknologi wireless, mulai dari konsep fundamental, arsitektur jaringan nirkabel, hingga inovasi terkini di era konektivitas modern.</p>
+          <div class="book-kw"><span>Wireless Technology</span><span>Network Architecture</span></div>
+        </div>
+        <div class="book-card" id="book2">
+          <div class="book-num">02</div>
+          <img src="sampul/buku2.jpeg" alt="Sampul Buku Keamanan Siber" class="book-cover" loading="lazy" />
+          <h3 class="book-title">Buku Keamanan Siber — Bab "Jenis-Jenis Serangan Siber"</h3>
+          <p class="book-desc">Kontribusi berupa satu bab khusus yang membahas taksonomi serangan siber secara komprehensif, mulai dari serangan jaringan, malware, hingga social engineering.</p>
+          <div class="book-kw"><span>Cybersecurity</span><span>Cyber Attacks</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Collaboration CTA -->
+  <section class="collab-section">
+    <div class="container">
+      <div class="collab-card">
+        <div class="collab-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        <div class="collab-text">
+          <h3 class="collab-title">Terbuka untuk Kolaborasi</h3>
+          <p class="collab-desc">Tertarik berdiskusi atau berkolaborasi dalam penelitian? Jangan ragu untuk menghubungi melalui DM.</p>
+        </div>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="collab-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          Kirim DM
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-name">Ir. Resky Ayu Dewi Talasari, S.Kom., M.Kom.</p>
+      <p class="footer-sub">Machine Learning &nbsp;·&nbsp; Deep Learning &nbsp;·&nbsp; Network Security</p>
+      <div class="footer-line"></div>
+      <p class="footer-copy">&copy; 2026 Resky Ayu Dewi Talasari. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
